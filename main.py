@@ -1,2 +1,5 @@
-for i in range(5,0,-1):
-    print(i, end= ' ')
+nedelya =input()
+if nedelya == "Суботта" or nedelya == "Воскресенье":
+    print("Выходной")
+else:
+    print("Рабочий день")
