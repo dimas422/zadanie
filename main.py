@@ -1,4 +1,5 @@
-while True:
- a = input()
- if a == "stop":
-  break
+a = input()
+if a == "":
+    print("Пусто")
+else:
+    print("Непустой")
