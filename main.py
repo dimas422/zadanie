@@ -1,4 +1,2 @@
-while True:
- a = input()
- if a == "stop":
-  break
+aa = int(input())
+print(f"rezultat: {aa*10}")
