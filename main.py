@@ -1,4 +1,6 @@
-a = input()
+a = int(input())
 b = int(input())
-for i in range(b):
-    print(a, end=' ')
+if a > b:
+    print(a)
+else:
+    print(b)
