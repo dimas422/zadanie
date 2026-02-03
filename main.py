@@ -1,3 +1,5 @@
-a = int(input())
-b = int(input())
-print((a+ b)/2)
+a =input()
+if a == "admin":
+    print("Доступ запрещен")
+else:
+    print("Доступ запрещен")
