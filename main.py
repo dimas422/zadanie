@@ -1,5 +1,7 @@
-s = float(input())
-if s > 1000:
-    print(s * 0.9)
+a = int(input())
+if a == 5:
+    print("Отлично")
+elif a == 4:
+    print("Хорошо")
 else:
-    print(s)
+    print("Старайся")
