@@ -1,4 +1,5 @@
-sum = int(input())
-summa = int(input())
-cho = sum + summa
-print(f"summa {sum} i {summa} ravno {cho}")
+a = int(input())
+if a >= 10 and a <= 20:
+    print("В диапозоне")
+else:
+    print("Не в диапозоне")
