@@ -1,3 +1,5 @@
-n = int(input())
-if n % 3 == 0:
-    print("Да")
+a = int(input())
+s = 0
+for i in range(a+1):
+    s +=i
+print(s)
