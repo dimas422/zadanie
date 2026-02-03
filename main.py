@@ -1,5 +1,2 @@
-a =input()
-if a == "admin":
-    print("Доступ запрещен")
-else:
-    print("Доступ запрещен")
+for i in range(1, 5):
+    print(i ** 2, end=' ')
