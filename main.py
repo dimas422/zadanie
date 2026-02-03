@@ -1,2 +1,5 @@
-for i in range(2,11,2):
-    print(i)
+a = input()
+if "а" in a:
+    print("Найдено")
+else:
+    print("Не найдено")
